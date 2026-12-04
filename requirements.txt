@@ -1,0 +1,17 @@
+# Tested in 2022 with Python 3.8. Versions are lower bounds, not exact pins.
+# Deep-learning models and feature extraction (Models_1CNN_2CNN_Distiller/)
+tensorflow>=2.6
+scikit-learn>=0.24
+numpy>=1.19
+pandas>=1.1
+nfstream>=6.3
+scapy>=2.4
+runstats>=2.0
+torch>=1.9            # only torch.multiprocessing is used by the feature extractor
+seaborn>=0.11
+matplotlib>=3.3
+# Classic-ML pipeline (BOA_Models/)
+scipy>=1.5
+xgboost>=1.3
+pyshark>=0.4
+# MAppGraph notebooks have their own list: mappgraph/requirements.txt

@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+*.pcap
+*.pcapng
+*.csv
+*-classification-report-*.txt
+error_log.txt
+.venv/
+venv/
+.env
+.DS_Store
